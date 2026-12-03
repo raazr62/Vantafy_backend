@@ -13,8 +13,6 @@ from channels.routing import ProtocolTypeRouter, URLRouter
 from channels.auth import AuthMiddlewareStack
 from apps.chat.routing import websocket_urlpatterns
 
-import utils.transport
-import utils.session
 # Get the Django ASGI application
 django_asgi_app = get_asgi_application()
 
